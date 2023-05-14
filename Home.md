@@ -1,3 +1,11 @@
-Welcome to the Simple Survival Tweaks wiki!
+# Welcome to the Simple Survival Tweaks wiki!
 
-Here you can find information on each feature of the mod, together with a tutorial on how to use it. It's a WIP, so there will be more info soon
+Take a look at the wiki pages for all the features
+
+## Getting Started
+
+If you are someone wanting to use this mod in a survival world, check out these tutorials:
+- [Windows](https://fabricmc.net/wiki/player:tutorials:install_mcl:windows)
+- [Other](https://fabricmc.net/wiki/install)
+
+If you  want to add this mod to a server, check this [tutorial](https://fabricmc.net/wiki/player:tutorials:server:windows)
